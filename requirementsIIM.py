@@ -1,9 +1,0 @@
-streamlit
-pandas
-numpy
-plotly
-matplotlib
-gym>=0.21.0
-seaborn>=0.12.0
-torch>=1.13.0
-scipy
